@@ -28,3 +28,4 @@ writeFileSync("/output/" + outputName, swappedLines.join("\n"), "utf8");
 
 // Revision: code-point spread rechecked on an emoji line;
 // astral characters swap whole, never as surrogate halves.
+// Second look: empty lines pass through the split untouched.
